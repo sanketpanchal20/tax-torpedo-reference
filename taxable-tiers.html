@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The taxable tiers — tax torpedo reference</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="sitenav"><div class="navwrap">
+  <a class="logo" href="index.html">Tax torpedo — full reference</a>
+  <div class="links">
+    <a href="index.html">Overview</a>
+    <a href="provisional-income.html">Provisional income</a>
+    <a href="taxable-tiers.html" aria-current="page">Taxable tiers</a>
+    <a href="the-torpedo.html">The torpedo</a>
+    <a href="animation-notes.html">For the animation</a>
+  </div>
+</div></nav>
+
+<div class="container">
+  <div class="hero" style="padding-top:40px;">
+    <p class="eyebrow">02 &middot; The taxable tiers</p>
+    <h1>0%, 50%, 85% aren't tax rates</h1>
+    <p class="lead">They're limits on how much of a Social Security benefit can be pulled into taxable income. What actually happens is a "smaller of" comparison that phases in gradually &mdash; not a flat percentage applied to anything.</p>
+  </div>
+
+  <h2>The comparison</h2>
+  <div class="formula">taxable Social Security = the SMALLER of:<br>&nbsp;&nbsp;50% of your benefit<br>&nbsp;&nbsp;or 50% of (provisional income &minus; $32,000)</div>
+  <p>A steeper version of this same comparison uses 85% and $44,000 once provisional income also crosses that second line &mdash; more on that below.</p>
+
+  <h2>Worked example</h2>
+  <p>Continuing the numbers from the provisional income page: $30,000 other income, $20,000 Social Security benefit, $40,000 provisional income.</p>
+
+  <div class="compare2">
+    <div class="box"><div class="lbl">50% of benefit</div><div class="val">$10,000</div></div>
+    <div class="box win"><div class="lbl">50% of (provisional &minus; $32,000)</div><div class="val">$4,000</div></div>
+  </div>
+  <p>The smaller number wins: <strong>$4,000</strong> of the $20,000 Social Security benefit becomes taxable &mdash; not $10,000, and nowhere near "50% of the check." It phases in gradually as provisional income climbs, not as a flat cut.</p>
+
+  <table class="steps">
+    <tr><td>Other income</td><td>$30,000</td></tr>
+    <tr><td>50% of Social Security ($20,000 benefit)</td><td>$10,000</td></tr>
+    <tr><td>Provisional income</td><td>$40,000</td></tr>
+    <tr><td>Provisional income &minus; $32,000</td><td>$8,000</td></tr>
+    <tr><td>50% of that</td><td>$4,000</td></tr>
+    <tr><td><strong>Taxable Social Security</strong></td><td><strong>$4,000</strong></td></tr>
+  </table>
+
+  <h2>Past $44,000 &mdash; the 85% comparison stacks on top</h2>
+  <p>Once provisional income also crosses $44,000, a second, steeper comparison kicks in using 85% and the $44,000 threshold instead of 50% and $32,000. The arithmetic gets more layered, but the principle is identical: compare two numbers, tax whichever is smaller.</p>
+
+  <div class="callout danger">
+    <h3>No matter what</h3>
+    <p>At most 85% of a person's total Social Security benefit can ever be taxed &mdash; even for the highest earners. The remaining 15% is permanently tax-free by law. This is a ceiling on the total benefit, not on any single dollar.</p>
+  </div>
+
+  <div class="pager">
+    <a href="provisional-income.html">&larr; Provisional income</a>
+    <a href="the-torpedo.html">Next: the torpedo zone &rarr;</a>
+  </div>
+</div>
+
+<footer class="sitefoot">Educational reference for internal creative planning. Not financial or tax advice.</footer>
+</body>
+</html>

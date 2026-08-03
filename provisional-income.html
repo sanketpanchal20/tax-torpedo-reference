@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Provisional income — tax torpedo reference</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="sitenav"><div class="navwrap">
+  <a class="logo" href="index.html">Tax torpedo — full reference</a>
+  <div class="links">
+    <a href="index.html">Overview</a>
+    <a href="provisional-income.html" aria-current="page">Provisional income</a>
+    <a href="taxable-tiers.html">Taxable tiers</a>
+    <a href="the-torpedo.html">The torpedo</a>
+    <a href="animation-notes.html">For the animation</a>
+  </div>
+</div></nav>
+
+<div class="container">
+  <div class="hero" style="padding-top:40px;">
+    <p class="eyebrow">01 &middot; Provisional income</p>
+    <h1>The number that decides everything</h1>
+    <p class="lead">Provisional income isn't taxed itself. It's a separate calculation the IRS uses only to figure out how much of a Social Security check gets pulled into taxable income.</p>
+  </div>
+
+  <div class="formula">provisional income&nbsp;=&nbsp;other income&nbsp;+&nbsp;tax-exempt interest&nbsp;+&nbsp;50% of Social Security</div>
+
+  <h2>Three ingredients, stacked</h2>
+  <p>Say someone has $30,000 of other income (IRA withdrawals, wages), no tax-exempt interest, and a $20,000 Social Security benefit.</p>
+
+  <div class="stackbar">
+    <div class="seg" style="width:75%;background:#e8b84b;">$30,000</div>
+    <div class="seg" style="width:25%;background:#3ddc97;">$10,000</div>
+  </div>
+  <div class="stackbar-legend">
+    <span><span class="legend-dot" style="background:#e8b84b;"></span>other income &mdash; IRA withdrawals, wages</span>
+    <span><span class="legend-dot" style="background:#3ddc97;"></span>50% of Social Security ($20,000 &rarr; $10,000)</span>
+  </div>
+  <p>Total provisional income: <strong style="font-family:'IBM Plex Mono',monospace;">$40,000</strong>.</p>
+
+  <h2>Where that number lands</h2>
+  <p>On its own, the total means nothing. It only matters once it's dropped onto the threshold line.</p>
+
+  <div class="scale">
+    <div class="zone" style="left:0;width:45%;background:rgba(61,220,151,0.12);color:#3ddc97;">0% zone</div>
+    <div class="zone" style="left:45%;width:20%;background:rgba(232,184,74,0.12);color:#e8b84b;">50% zone</div>
+    <div class="zone" style="left:65%;width:35%;background:rgba(255,107,91,0.12);color:#ff6b5b;">85% zone</div>
+    <div class="marker" style="left:45%;"><span class="m-label">$32,000</span></div>
+    <div class="marker" style="left:65%;"><span class="m-label">$44,000</span></div>
+    <div class="marker you" style="left:58%;"><span class="m-label">you: $40,000</span></div>
+  </div>
+  <div class="scale-ticks"><span>$0</span><span>above</span></div>
+
+  <div class="callout">
+    <p>This $40,000 lands inside the 50% zone. That does not mean 50% of the $40,000 is taxed, and it does not mean 50% of the Social Security check is taxed. It means a specific formula kicks in &mdash; covered next.</p>
+  </div>
+
+  <div class="pager">
+    <a href="index.html">&larr; Overview</a>
+    <a href="taxable-tiers.html">Next: the taxable tiers &rarr;</a>
+  </div>
+</div>
+
+<footer class="sitefoot">Educational reference for internal creative planning. Not financial or tax advice.</footer>
+</body>
+</html>
